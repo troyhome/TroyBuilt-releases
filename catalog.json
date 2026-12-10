@@ -1411,14 +1411,14 @@
    "id": "su-manager",
    "name": "TroyBuilt Manager",
    "extension": "SU Manager",
-   "version": "2.13.1",
+   "version": "2.13.2",
    "cat": "workflow",
-   "file": "su_manager.rbz",
-   "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/su_manager.rbz",
+   "file": "troybuilt_manager.rbz",
+   "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/troybuilt_manager.rbz",
    "tagline": "A friendlier extension manager, with every TroyBuilt plugin one click away.",
    "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. NightOut dark mode is built in. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
    "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back.",
-   "whatsnew": "New name: SU Manager is now TroyBuilt Manager (same plugin, same settings). New TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures and an Install or Update button right in the panel. TroyBuilt logo on that page and on each TroyBuilt plugin's description.",
+   "whatsnew": "Fix: loading a workspace with \"Remember toolbar spots\" now brings back only toolbar and panel positions, so other plugins' settings (like Tabby's tools) are no longer reset to old copies. The workspace edit page no longer grows the window off screen.",
    "icon": "catalog/su-manager/plugged_up.svg",
    "tools": [
     {
