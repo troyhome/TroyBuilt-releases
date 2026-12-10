@@ -26,14 +26,14 @@
    "id": "axinul",
    "name": "AxiNul",
    "extension": "AxiNul",
-   "version": "1.5.2",
+   "version": "1.5.3",
    "cat": "modeling",
    "file": "axinul.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/axinul.rbz",
    "tagline": "Reset the axes of groups and components without moving anything.",
    "use": "Fixes groups and components whose axes are crooked, off to one side or scaled: the selection, the whole model, or one click at a time, inside nested groups too. Line the axes up with the object's own shape (so its box and Scale grips hug it, even tilted), the world, the parent, or keep their direction; put the origin at a corner, bottom middle, center, or leave it. Scale is baked into the geometry.",
    "notes": "One Undo per run; big jobs show a progress bar with Cancel. Flat cut-outs and FaceMe figures stay upright. Every panel box has a ? button that opens Help with an animated example.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/axinul/reset_selection.svg",
    "tools": [
     {
@@ -72,14 +72,14 @@
    "id": "betterdrop",
    "name": "BetterDrop",
    "extension": "BetterDrop",
-   "version": "1.3.2",
+   "version": "1.3.3",
    "cat": "site",
    "file": "betterdrop.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/betterdrop.rbz",
    "tagline": "Cars land on all four tires; trees and people drop straight down.",
    "use": "Sets entourage onto sloped terrain. Cars are tilted to match the ground so every tire touches. Trees, people and signs drop straight down and stay upright. Only the terrain you click is used, so roofs, trees and other cars in the way are ignored. A group holding a row of cars drops each car on its own.",
    "notes": "Press Enter instead of clicking to reuse the terrain from last time.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/betterdrop/drop_tilt.svg",
    "tools": [
     {
@@ -114,14 +114,14 @@
    "id": "betterscale",
    "name": "BetterScale",
    "extension": "BetterScale",
-   "version": "1.6.4",
+   "version": "1.6.5",
    "cat": "modeling",
    "file": "betterscale.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/betterscale.rbz",
    "tagline": "Box scaling in any direction, stretching, tapering and scaling by reference.",
    "use": "Scale things that sit at an angle, scale about any point you choose, make a table longer without stretching its legs, turn a cylinder into a cone, or scale something so two of its points land on two other points (like lining up an aerial photo with a terrain image). A blue box lines up with whatever you select and a see-through preview follows the mouse until you click.",
    "notes": "Arrow keys switch the box between best fit, model axes and each object's own axes.",
-   "whatsnew": "New Point Stretch tool: click a side grip, then the start and end points (or type a distance), and only what crosses the start stretches. Esc now leaves the tool, also from the panel. Box Taper with Follow skips steps like a footing. Menu now under Extensions > TroyBuilt (the new name for TroyPlugs).",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/betterscale/better_scale.svg",
    "tools": [
     {
@@ -170,14 +170,14 @@
    "id": "escapee",
    "name": "Escapee",
    "extension": "Escapee",
-   "version": "2.0.11",
+   "version": "2.0.12",
    "cat": "workflow",
    "file": "escapee.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/escapee.rbz",
    "tagline": "Zoom straight through trees instead of getting stuck in them.",
    "use": "Pick the tags or objects the mouse wheel should ignore: trees, bushes, glass, entourage. They stay visible, but scrolling passes straight through them. Walking with SketchUp's Walk tool passes through them too, while walls still stop you. If you do end up inside a tree, Pop Out gets you to the nearest clear spot.",
    "notes": "Nothing is saved in your model; the list starts empty each time.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/escapee/pick.svg",
    "tools": [
     {
@@ -207,14 +207,14 @@
    "id": "fencey-rail",
    "name": "Fencey-Rail",
    "extension": "Fencey-Rail",
-   "version": "1.9.8",
+   "version": "1.9.9",
    "cat": "building",
    "file": "fencey_rail.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/fencey_rail.rbz",
    "tagline": "Parametric railings and fences that follow decks, stairs and ramps.",
    "use": "Pick edges, a face or a stair outline, or draw points, and get a full railing: picket, cable, glass, bars, iron, panel, mesh, pipe or guard + handrail. Change style, size, rails, posts and materials in the panel and the railing updates live, with a 3D preview of a sample railing. Posts can be spaced exactly, evenly or by count, and a new run joins onto an open railing end. Add gates (swing, double, sliding, pool gate), and check it against home, commercial, pool or ADA ramp code with a Fix button.",
    "notes": "Formerly Rail-Mator (installs over it). Your own top rail and post shapes are saved and show up in every model.",
-   "whatsnew": "Edit Railing grips drag like the Line tool: they snap to geometry, and on flat ground they slide square along red or green (arrow keys lock a direction). Menu now under Extensions > TroyBuilt (the new name for TroyPlugs).",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/fencey-rail/edges.svg",
    "tools": [
     {
@@ -257,14 +257,14 @@
    "id": "find-my-faces",
    "name": "Find My Faces",
    "extension": "Find My Faces",
-   "version": "1.7.0",
+   "version": "1.7.1",
    "cat": "modeling",
    "file": "find_my_faces.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/find_my_faces.rbz",
    "tagline": "Faces from messy linework, gap fixing, curve selection and cleanup.",
    "use": "For imported CAD lines, traced outlines and organic shapes that refuse to fill in. Make Faces closes small gaps and fills every closed outline; Auto Fix closes gaps of any size on its own. It selects whole runs of unwelded lines in one click, closes gaps, cleans up stray lines and extra edges, and hides every line of a selection in one click. The gap tolerance scales with the drawing, so it works on a small detail and a big site plan alike.",
    "notes": "No sounds and no pop-ups. Results show at the bottom left of the model for a few seconds.",
-   "whatsnew": "New Auto Fix button closes every gap of any size and makes the faces. New Clean Up button (broom) removes stray lines and extra edges between faces of the same color, with a preview. Cleanup is now called Close Up and only closes gaps. Lines lying on a face now cut it. New SketchUp-style options panel, and results show in the model.",
+   "whatsnew": "New Auto Fix button closes every gap of any size and makes the faces. New Clean Up button (broom) removes stray lines and extra edges between faces of the same color, with a preview. Cleanup is now called Close Up and only closes gaps. Lines lying on a face now cut it. New SketchUp-style options panel, and results show in the model. Also: TroyBuilt now shows as the author in SketchUp's Extension Manager.",
    "icon": "catalog/find-my-faces/make_faces.svg",
    "tools": [
     {
@@ -324,14 +324,14 @@
    "id": "ginzu",
    "name": "Ginzu",
    "extension": "Ginzu",
-   "version": "1.0.7",
+   "version": "1.0.8",
    "cat": "modeling",
    "file": "ginzu.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/ginzu.rbz",
    "tagline": "Draw an outline, then slice, crop or split off everything it crosses.",
    "use": "Select groups, components or loose geometry (or nothing, for everything in view), click the corners of an outline or drag a rectangle, and Ginzu cuts through all of it at once. The only difference between the tools is what happens to the other side: Slice keeps it joined, Crop deletes it, Detach makes it its own group. The outline follows the face under the cursor; Shift locks the plane, Ctrl (Option on Mac) puts it on the ground, Tab flips which side.",
    "notes": "One Undo per outline; big jobs show a progress bar with Cancel. Groups inside groups are cut too (or kept whole), and component copies are made unique first unless you pick All copies. Untested in SketchUp.",
-   "whatsnew": "Simpler one-page help with the real toolbar icons beside every tool. One-click plane cuts moved to their own plugin, Samurai-4-u.",
+   "whatsnew": "Simpler one-page help with the real toolbar icons beside every tool. One-click plane cuts moved to their own plugin, Samurai-4-u. Also: TroyBuilt now shows as the author in SketchUp's Extension Manager.",
    "icon": "catalog/ginzu/slice.svg",
    "tools": [
     {
@@ -374,14 +374,14 @@
    "id": "ivy-league",
    "name": "Ivy League",
    "extension": "Ivy League",
-   "version": "1.7.7",
+   "version": "1.7.8",
    "cat": "building",
    "file": "ivy_league.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/ivy_league.rbz",
    "tagline": "Grows climbing ivy over your model.",
    "use": "Paint a spot, draw a path, hang it off a ledge, or cover selected faces, and ivy grows over the surfaces: climbing, turning at corners and going over edges. Each tool has its own growth settings, or link any of them. Leaves are bent photo-real leaf shapes, and you can add your own leaf pictures in the Leaf Library. Opacity masks export for Enscape, Twinmotion and V-Ray.",
    "notes": "While growing: Tab gives a new look, Up and Down make it longer or shorter.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/ivy-league/grow.svg",
    "tools": [
     {
@@ -429,14 +429,14 @@
    "id": "lights-on",
    "name": "Lights On",
    "extension": "Lights On",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "cat": "workflow",
    "file": "lights_on.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/lights_on.rbz",
    "tagline": "One button: all these plugins' panels light or night, on Mac and Windows.",
    "use": "Click the light bulb to switch every panel of these plugins between light and night (dark). Panels already open switch right away and new ones open the same way; the choice is remembered. Works on Mac and Windows. Other companies' panels are left alone.",
-   "notes": "If NightOut or SU Manager is installed, Lights On just flips NightOut's dark panels switch, so the two never fight.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "notes": "If NightOut or TroyBuilt Manager is installed, Lights On just flips NightOut's dark panels switch, so the two never fight.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/lights-on/lights_on.svg",
    "tools": [
     {
@@ -451,14 +451,14 @@
    "id": "matchup",
    "name": "MatchUp",
    "extension": "MatchUp",
-   "version": "2.11.4",
+   "version": "2.11.5",
    "cat": "site",
    "file": "matchup.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/matchup.rbz",
    "tagline": "Match the camera to a site photo, and the sun to its date and time.",
    "use": "Line your model up with a photo of the site by marking a few matching spots: building corners, a curb, a fence post. It works out the camera on its own and saves the view as a scene. If the photo has its date, time and location, the sun and shadows are set from it too. Formerly called Auto PhotoMatch.",
    "notes": "Six to eight sharp points, spread out and at different heights, give the best match.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/matchup/photomatch.svg",
    "tools": [
     {
@@ -493,14 +493,14 @@
    "id": "mega-push-pull",
    "name": "Mega Push Pull",
    "extension": "Mega Push Pull",
-   "version": "1.9.5",
+   "version": "1.9.6",
    "cat": "modeling",
    "file": "mega_push_pull.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/mega_push_pull.rbz",
    "tagline": "SketchUp's own Push/Pull, on many surfaces at once.",
    "use": "For massing models and site plans where many faces need the same height: building footprints, lots, planters, panels. Select them, click one and move. Every selected face moves the same distance, live, just like native Push/Pull. It reaches into groups and components without opening them. Flatten turns messy CAD linework into clean flat faces ready to extrude.",
    "notes": "Ctrl keeps the start faces, double-click repeats the last distance, Esc puts everything back.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/mega-push-pull/mega_push_pull.svg",
    "tools": [
     {
@@ -545,7 +545,7 @@
    "file": "night_out.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/night_out.rbz",
    "tagline": "Dark SketchUp interface in a color you pick, plus dark plugin panels.",
-   "use": "Turns SketchUp's interface dark in a color you pick (Windows, SketchUp 2024 and newer), with a light or dark modeling window. Panels of all these plugins go dark with it, with no change to the plugins. Your materials are never changed. NightOut is also built into SU Manager; install this one only if you want it on its own.",
+   "use": "Turns SketchUp's interface dark in a color you pick (Windows, SketchUp 2024 and newer), with a light or dark modeling window. Panels of all these plugins go dark with it, with no change to the plugins. Your materials are never changed. NightOut is also built into TroyBuilt Manager; install this one only if you want it on its own.",
    "notes": "Switching styles or scenes keeps the new style's colors as your own and darkens it again.",
    "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
    "icon": "catalog/night-out/night_out.svg",
@@ -572,14 +572,14 @@
    "id": "parametric-roof",
    "name": "Parametric Roof",
    "extension": "Parametric Roof",
-   "version": "2.6.10",
+   "version": "2.6.11",
    "cat": "building",
    "file": "parametric_roof.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/parametric_roof.rbz",
    "tagline": "Roofs you can keep editing, on any outline.",
    "use": "Click the top of your walls and get a roof. Select it later and change the pitch, overhangs, style or which walls are gable ends, and it rebuilds right away. Styles: hip, gable, shed, Dutch gable, gambrel, mansard, flat, parapet and jerkinhead. Modeled finishes include shingles, clay tile, standing-seam metal, shakes and open rafters, with ridge caps, gutters and fascia. Roofs next to each other join on their own in clean valleys, and a roof runs up to a taller wall beside it. It can roof a whole block of massing boxes at once with a random mix.",
    "notes": "Save a roof you like under My roofs to reuse it.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/parametric-roof/roof.svg",
    "tools": [
     {
@@ -646,14 +646,14 @@
    "id": "ramp-it-up",
    "name": "Ramp It Up",
    "extension": "Ramp It Up",
-   "version": "1.5.8",
+   "version": "1.5.9",
    "cat": "building",
    "file": "ramp_it_up.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/ramp_it_up.rbz",
    "tagline": "Ramps from an edge, a lifted path or drawn, with railings and code check.",
    "use": "Make a ramp three ways: from a top edge (straight out or along the wall), by lifting a flat strip, or by drawing its center line. Set rise or slope, width, landings, sides and curbs in one tabbed panel, laid out in build order, with the preview attached: hover a setting and that part lights up orange. Railings are real Fencey-Rail railings. ADA or home code check with Fix, which keeps the railing type you chose.",
    "notes": "Needs Fencey-Rail 1.9.4 or newer for metal ADA handrails on wood railings. Right-click a ramp for Reverse, Flip Side, landings and more. Drawing: arrow keys put the ramp left, right or centered on the line.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/ramp-it-up/edge.svg",
    "tools": [
     {
@@ -697,14 +697,14 @@
    "id": "rounders",
    "name": "Rounders",
    "extension": "Rounders",
-   "version": "1.3.4",
+   "version": "1.3.5",
    "cat": "modeling",
    "file": "rounders.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/rounders.rbz",
    "tagline": "Round and chamfer edges, with live editing.",
    "use": "Softens hard edges the way real objects have them: rounded table tops, chamfered beams, eased corners on furniture and trim. Pick edges, faces, corners or a whole group and see the rounded result before you apply it. Groups keep their original sharp shape, so you can go back, change the box with any tool, and the rounding rebuilds itself.",
    "notes": "Right-click inside either tool to switch between Round, Round with sharp corners and Chamfer.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/rounders/round.svg",
    "tools": [
     {
@@ -749,14 +749,14 @@
    "id": "samurai4u",
    "name": "Samurai-4-u",
    "extension": "Samurai-4-u",
-   "version": "1.0.2",
+   "version": "1.0.4",
    "cat": "modeling",
    "file": "samurai_4_u.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/samurai_4_u.rbz",
-   "tagline": "One click cuts along a see-through plane: slice, crop, detach or section.",
-   "use": "Pick a tool and point at a face: a see-through plane follows the cursor, square to that face. One click cuts the face along the plane; keep clicking to make a grid. Hold Ctrl (Option on Mac) to cut every flat face on that side, or select faces first. Arrow keys turn the plane to red, green or blue (Down: back to the face), Shift locks it, Alt (Command on Mac) keeps it upright, Tab flips the side Crop deletes or Detach takes.",
-   "notes": "Cuts faces by default; switch the panel to Whole objects to cut groups, components and loose geometry all the way through. Section always works on whole objects and changes nothing. One Undo per click. Installs beside Ginzu (Ginzu draws outlines, Samurai-4-u cuts planes). Untested in SketchUp.",
-   "whatsnew": "New in the catalog: Samurai-4-u cuts with one click along a plane that follows the face under the cursor. Ctrl cuts the whole side.",
+   "tagline": "One click cuts along a see-through plane: slice, crop, group off or make a slab.",
+   "use": "Pick a tool and point at a face: a see-through plane follows the cursor, square to that face. One click cuts the face along the plane; keep clicking to make a grid. Hold Ctrl (Option on Mac) to cut every flat face on that side, or select faces first. Arrow keys turn the plane to red, green or blue (Down: back to the face), Shift locks it, Alt (Command on Mac) keeps it upright, Tab flips the side Crop deletes or Group Off takes.",
+   "notes": "Cuts faces by default; switch the panel to Whole objects to cut groups, components and loose geometry all the way through. Slab always works on whole objects and changes nothing. One Undo per click. Installs beside Ginzu (Ginzu draws outlines, Samurai-4-u cuts planes). Untested in SketchUp.",
+   "whatsnew": "Detach is now called Group Off and Section is now called Slab, with new toolbar icons. TroyBuilt now shows as the author in SketchUp's Extension Manager.",
    "icon": "catalog/samurai4u/slice.svg",
    "tools": [
     {
@@ -770,12 +770,12 @@
      "icon": "catalog/samurai4u/crop.svg"
     },
     {
-     "name": "Detach",
+     "name": "Group Off",
      "desc": "Cuts, then makes the part on the arrow side its own group.",
      "icon": "catalog/samurai4u/detach.svg"
     },
     {
-     "name": "Section",
+     "name": "Slab",
      "desc": "Makes a new group of the cut shape where the plane goes through. Nothing changes.",
      "icon": "catalog/samurai4u/section.svg"
     },
@@ -804,14 +804,14 @@
    "id": "sceneout",
    "name": "SceneOut",
    "extension": "SceneOut",
-   "version": "1.2.4",
+   "version": "1.2.5",
    "cat": "workflow",
    "file": "sceneout.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/sceneout.rbz",
    "tagline": "Export checked scenes to images from one small panel.",
    "use": "Check the scenes you want, pick a size, line weight and file type, and export them all in one go. Export Again repeats the last export in one click without opening the panel. File names can include the model, scene, number, date and size. Settings can be saved inside the model. Optional colored shadows use the same method as TheShadow.",
    "notes": "Reworked from a friend's Scene Exporter; settings saved by it are read too.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/sceneout/sceneout.svg",
    "tools": [
     {
@@ -841,14 +841,14 @@
    "id": "site-drape",
    "name": "Site Drape",
    "extension": "Site Drape",
-   "version": "3.0.3",
+   "version": "3.0.4",
    "cat": "site",
    "file": "site_drape.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/site_drape.rbz",
    "tagline": "Drape plans onto terrain and make terrain from contours.",
    "use": "Lay a site plan, lots or building outlines onto a terrain or any other surface. The draped copy follows every edit of the original or the surface, or you can update by hand. Paint shapes, raise them into blocks, or bake them into plain geometry. It also turns imported CAD contours into a clean terrain and gives a terrain a solid base like a site model.",
    "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This and Terrain Base for terrains. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/site-drape/plan.svg",
    "tools": [
     {
@@ -907,14 +907,14 @@
    "id": "siteseer",
    "name": "SiteSeer",
    "extension": "SiteSeer",
-   "version": "0.4.7",
+   "version": "0.4.8",
    "cat": "site",
    "file": "site_seer.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/site_seer.rbz",
    "tagline": "Bring the real place into SketchUp: photo-real 3D city, terrain and more.",
    "use": "Pick an area on a map and import Google's photo-real 3D city through your own free Cesium key (or your own Google key), at a quality from Fast to Max. Add real terrain with a Google or USGS ground photo, plain OpenStreetMap buildings, and roads, paths, water and parks, mixed in one send. Replaces Site Context Importer.",
    "notes": "Start with an area about 1000 ft across. Sending the same area again replaces it.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/siteseer/site_seer.svg",
    "tools": [
     {
@@ -934,14 +934,14 @@
    "id": "smoother",
    "name": "Smoother",
    "extension": "Smoother",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "cat": "modeling",
    "file": "smoother.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/smoother.rbz",
    "tagline": "One-click soften and smooth, with your last settings.",
    "use": "Select something and click Smooth Run: lines between faces that bend less than the angle (40 by default) are softened and smoothed, and edges are made sharp. Groups and components are smoothed inside. Color borders stay crisp unless you ask otherwise, and faces turned back-side-out don't fool it.",
    "notes": "Changes in the panel apply live to the selection; one slider drag is one Undo.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/smoother/smooth_run.svg",
    "tools": [
     {
@@ -981,14 +981,14 @@
    "id": "soapy-revit",
    "name": "Soapy Revit",
    "extension": "Soapy Revit",
-   "version": "1.18.1",
+   "version": "1.18.2",
    "cat": "workflow",
    "file": "soapy_revit.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/soapy_revit.rbz",
    "tagline": "Bring a Revit model into SketchUp and tidy it up in one click.",
    "use": "Imports a Revit (.rvt) file with SketchUp's own importer, a .soapy file from the Soapy Revit Export add-in for Revit (no Revit importer needed), or an IFC. Then one Tidy Up button cleans it: throws away tags you don't want (Rooms, Levels, Stairs...), centers it on 0,0,0, removes stray far-off pieces, and rebuilds the rest as one clean group per tag, with doors, windows and furniture as their own groups or shared components and glass grouped inside.",
    "notes": "A small dialog asks about stray pieces, centering and levels before anything comes in. Reimport a newer .soapy export in place, even after Tidy Up: only what changed or everything; keep, pick or replace pieces you edited, and keep your materials. Exterior and interior walls go on their own tags, sorted by the building's shape. Rename tags and reimports follow. Every long job shows progress with a Cancel that undoes everything.",
-   "whatsnew": "New Clean Up Walls button: select a wall group and it joins the pieces, removes faces hidden inside the walls and extra lines, then closes the group again. Also: stray far-off bits inside one piece (like a site topo) are now removed too. Menu now under Extensions > TroyBuilt (the new name for TroyPlugs).",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/soapy-revit/import.svg",
    "tools": [
     {
@@ -1047,14 +1047,14 @@
    "id": "stand-in",
    "name": "Stand-In",
    "extension": "Stand-In",
-   "version": "1.4.2",
+   "version": "1.4.3",
    "cat": "workflow",
    "file": "stand_in.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/stand_in.rbz",
    "tagline": "Your own scale figure in every new model.",
    "use": "Swap the person SketchUp puts in new models for one of your own figures, or none at all. A green bar shows which figure new models open with, and a switch turns it off. Put a figure in the model you have open with one click. Each figure can also remember the spot where new models put it.",
    "notes": "Figures are saved in your own user folder, so no admin rights are needed.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/stand-in/stand_in.svg",
    "tools": [
     {
@@ -1074,14 +1074,14 @@
    "id": "startmeup",
    "name": "StartMeUp",
    "extension": "StartMeUp",
-   "version": "1.1.1",
+   "version": "1.1.3",
    "cat": "workflow",
    "file": "startmeup.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/startmeup.rbz",
    "tagline": "Find out which plugins slow down SketchUp's start.",
-   "use": "Times each plugin while SketchUp starts and lists the slowest first (last start or average of the last 10). Orange bars are over 1 second. Copy the list, jump to SU Manager to turn slow plugins off, or use Restart SketchUp to time the next start right away. Plugins you turned off are left out.",
+   "use": "Times each plugin while SketchUp starts and lists the slowest first (last start or average of the last 10). Orange bars are over 1 second. Copy the list, jump to TroyBuilt Manager to turn slow plugins off, or use Restart SketchUp to time the next start right away. Plugins you turned off are left out.",
    "notes": "Install, then restart SketchUp once to get the first timing. SketchUp's own built-in extensions are not timed.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "The button that opens the extension manager now says TroyBuilt Manager. TroyBuilt now shows as the author in SketchUp's Extension Manager.",
    "icon": "catalog/startmeup/startup_times.svg",
    "tools": [
     {
@@ -1101,14 +1101,14 @@
    "id": "street-facade",
    "name": "Street Facade",
    "extension": "Street Facade",
-   "version": "1.6.4",
+   "version": "1.6.5",
    "cat": "site",
    "file": "street_facade.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/street_facade.rbz",
    "tagline": "Street pictures to straightened facade textures.",
    "use": "Pick a facade in a street picture or your own photo, click the same four corners on a face in SketchUp, and the picture is straightened and applied to the face at full resolution. Optional AI cleanup removes trees, cars and people and evens out the light. AI can also make simple geometry from the facade. Works like Google's old Building Maker.",
    "notes": "Keys for Mapillary and the AI services are your own and stay on your computer.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/street-facade/facade.svg",
    "tools": [
     {
@@ -1130,68 +1130,17 @@
    ]
   },
   {
-   "id": "su-manager",
-   "name": "SU Manager",
-   "extension": "SU Manager",
-   "version": "2.11.1",
-   "cat": "workflow",
-   "file": "su_manager.rbz",
-   "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/su_manager.rbz",
-   "tagline": "A friendlier extension manager, with workspaces and setup sync built in.",
-   "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from troy's public GitHub releases) and uninstall them cleanly. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. NightOut dark mode is built in. Formerly Plugged Up; replaces Workspaces and SU Sync.",
-   "notes": "Extensions > TroyBuilt > SU Manager > Undo Last Load puts a loaded setup back.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
-   "icon": "catalog/su-manager/plugged_up.svg",
-   "tools": [
-    {
-     "name": "SU Manager",
-     "desc": "Opens the manager: Extensions (Details or List view) and Workspaces pages.",
-     "icon": "catalog/su-manager/plugged_up.svg"
-    },
-    {
-     "name": "Workspaces",
-     "desc": "Edit, update, remove or load a workspace; tick which extensions load and which toolbars show.",
-     "icon": "catalog/su-manager/workspaces.svg"
-    },
-    {
-     "name": "Install New Plugin",
-     "desc": "Picks an .rbz and installs it.",
-     "icon": "catalog/su-manager/install.svg"
-    },
-    {
-     "name": "Save My Setup",
-     "desc": "Saves extensions, toolbars, layout and shortcuts to one .susync file.",
-     "icon": "catalog/su-manager/save.svg"
-    },
-    {
-     "name": "Load a Setup",
-     "desc": "Shows what is different on this computer, then sets SketchUp up the same way.",
-     "icon": "catalog/su-manager/load.svg"
-    }
-   ],
-   "previews": [
-    {
-     "cap": "Details view",
-     "src": "catalog/su-manager/shot1.jpg"
-    },
-    {
-     "cap": "List view",
-     "src": "catalog/su-manager/shot2.jpg"
-    }
-   ]
-  },
-  {
    "id": "surface-tools",
    "name": "SurfaceTools",
    "extension": "SurfaceTools",
-   "version": "1.5.4",
+   "version": "1.5.5",
    "cat": "modeling",
    "file": "surface_tools.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/surface_tools.rbz",
    "tagline": "Draw on curved surfaces as live, editable shapes.",
    "use": "Draw paths, beds, pads and openings on terrain, domes, car bodies or curved walls. Everything starts as a live drawing that follows the surface when the surface changes. The line is always drawn on top, so it never gets buried in a bumpy surface. Color the shapes, then bake them into the surface when you are happy.",
    "notes": "A group of terrain tiles counts as one surface; lines run across the tiles.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/surface-tools/line.svg",
    "tools": [
     {
@@ -1271,14 +1220,14 @@
    "id": "tabby",
    "name": "Tabby",
    "extension": "Tabby",
-   "version": "1.3.7",
+   "version": "1.3.8",
    "cat": "workflow",
    "file": "tabby.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/tabby.rbz",
    "tagline": "A tabbed bar for your favorite plugins' tools.",
    "use": "Each tab has a text name and shows one plugin's tools (any installed extension, plus SketchUp's own tools); several plugins can share a tab. Click a tab, then a tool. The gear button opens an Edit panel to rename, reorder and remove tabs, add or remove single tools (even from other plugins), and set size, names, layout (tabs on top or a side bar) and fold, with OK/Cancel.",
    "notes": "Opens with SketchUp where you left it (Edit panel option). Right-click tools or tabs for quick changes. Blue title bar on Windows 11. Needs SketchUp 2022 or newer. Untested in SketchUp.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/tabby/tabby.svg",
    "tools": [
     {
@@ -1306,14 +1255,14 @@
    "id": "text-it-up",
    "name": "Text It Up",
    "extension": "Text It Up",
-   "version": "1.3.2",
+   "version": "1.3.3",
    "cat": "modeling",
    "file": "text_it_up.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/text_it_up.rbz",
    "tagline": "Editable 2D or 3D text in any font, with InDesign-style controls.",
    "use": "Type in the panel and click to place text in any installed font as 2D faces, 2D outline or 3D. Character controls (size, leading, kerning, tracking, scale, baseline, skew) and Paragraph controls (align, justify, indents, box width with wrapping, shading). A live preview follows the cursor; place it flat, standing or on a face.",
    "notes": "Drag the small icons to change values. SketchUp-style color picker with eyedropper and texture. Panel in Wide or Compact view.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/text-it-up/place.svg",
    "tools": [
     {
@@ -1347,14 +1296,14 @@
    "id": "textureview",
    "name": "TextureView",
    "extension": "TextureView",
-   "version": "1.7.0",
+   "version": "1.7.1",
    "cat": "materials",
    "file": "textureview.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/textureview.rbz",
    "tagline": "A gallery for your own texture folders.",
    "use": "Point it at your texture folders and browse them as a gallery, sorted into categories, with search and favorites. Click a texture to paint with it at real-world size. Texture sets (color, normal, roughness and so on) are grouped and loaded into one SketchUp material. Categories come from file names, or from the look of the picture when the name says nothing. Works offline.",
    "notes": "Also under Window > TextureView. The paint bucket button on a preview loads the texture and goes straight to painting.",
-   "whatsnew": "New SketchUp tray look for the whole window, and a View switcher: Grid, List with Thumbnails, or List (names only, with folder, map count, pixel size and file size).",
+   "whatsnew": "New SketchUp tray look for the whole window, and a View switcher: Grid, List with Thumbnails, or List (names only, with folder, map count, pixel size and file size). Also: TroyBuilt now shows as the author in SketchUp's Extension Manager.",
    "icon": "catalog/textureview/textureview.svg",
    "tools": [
     {
@@ -1374,14 +1323,14 @@
    "id": "theshadow",
    "name": "TheShadow",
    "extension": "TheShadow",
-   "version": "1.8.4",
+   "version": "1.8.5",
    "cat": "materials",
    "file": "theshadow.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/theshadow.rbz",
    "tagline": "Colored shadows, a sun dome, shadow studies, time-lapse, sun hours and sun paths.",
    "use": "SketchUp's shadows are always gray. Pick a shadow color and strength and see colored shadows right in the SketchUp view, then export the view or every scene with them. The Sun & Shadows panel replaces the Shadows tray: drag the sun on a dome, jump to study times (9 AM, Noon, 3 PM on the solstices) and make scenes, make time-lapse pictures, a GIF or a movie, color the ground and roofs by sun hours, and draw a real sun path diagram. Set North and Show North included.",
    "notes": "Long jobs (sun hours, time-lapse) have a Stop button. While you orbit the normal gray shadows show; the color comes back a moment after you stop.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/theshadow/theshadow.svg",
    "tools": [
     {
@@ -1435,14 +1384,14 @@
    "id": "tracedown",
    "name": "TraceDown",
    "extension": "TraceDown",
-   "version": "1.15.2",
+   "version": "1.15.3",
    "cat": "modeling",
    "file": "tracedown.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/tracedown.rbz",
    "tagline": "Turn a photo or picture into a flat SketchUp figure or colored faces.",
    "use": "Two modes. Make SU Figure: Gemini (your own key) redraws a photo as a flat outlined scale figure, from built-in instructions, your own saved presets, or an example drawing you like; or Copy Prompt for the Gemini app. Fine Tune: trace any PNG or JPG as Picture (the image itself, cut to its outline), Shapes (flat colors, up to 16, each its own group and material), Dots, Pixels or Lines. Remove Background runs free on your computer. Place Flat, Standing or FaceMe, sized by width or height.",
    "notes": "Tracing runs on your computer; only Make SU Figure and Cut Out use Gemini, and only with Use Gemini API on. Long jobs show a progress bar with Cancel. Sample a trace in the model to get its settings back.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/tracedown/trace_down.svg",
    "tools": [
     {
@@ -1459,17 +1408,73 @@
    ]
   },
   {
+   "id": "su-manager",
+   "name": "TroyBuilt Manager",
+   "extension": "SU Manager",
+   "version": "2.13.1",
+   "cat": "workflow",
+   "file": "su_manager.rbz",
+   "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/su_manager.rbz",
+   "tagline": "A friendlier extension manager, with every TroyBuilt plugin one click away.",
+   "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. NightOut dark mode is built in. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
+   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back.",
+   "whatsnew": "New name: SU Manager is now TroyBuilt Manager (same plugin, same settings). New TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures and an Install or Update button right in the panel. TroyBuilt logo on that page and on each TroyBuilt plugin's description.",
+   "icon": "catalog/su-manager/plugged_up.svg",
+   "tools": [
+    {
+     "name": "TroyBuilt Manager",
+     "desc": "Opens the manager: Extensions (Details or List view) and Workspaces pages.",
+     "icon": "catalog/su-manager/plugged_up.svg"
+    },
+    {
+     "name": "Get TroyBuilt Plugins",
+     "desc": "Opens the TroyBuilt page: every TroyBuilt plugin with Install or Update.",
+     "icon": "catalog/su-manager/plugged_up.svg"
+    },
+    {
+     "name": "Workspaces",
+     "desc": "Edit, update, remove or load a workspace; tick which extensions load and which toolbars show.",
+     "icon": "catalog/su-manager/workspaces.svg"
+    },
+    {
+     "name": "Install New Plugin",
+     "desc": "Picks an .rbz and installs it.",
+     "icon": "catalog/su-manager/install.svg"
+    },
+    {
+     "name": "Save My Setup",
+     "desc": "Saves extensions, toolbars, layout and shortcuts to one .susync file.",
+     "icon": "catalog/su-manager/save.svg"
+    },
+    {
+     "name": "Load a Setup",
+     "desc": "Shows what is different on this computer, then sets SketchUp up the same way.",
+     "icon": "catalog/su-manager/load.svg"
+    }
+   ],
+   "previews": [
+    {
+     "cap": "Details view",
+     "src": "catalog/su-manager/shot1.jpg"
+    },
+    {
+     "cap": "List view",
+     "src": "catalog/su-manager/shot2.jpg"
+    }
+   ]
+  },
+  {
    "id": "upstairs",
    "name": "Upstairs",
    "extension": "Upstairs",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "cat": "building",
    "file": "upstairs.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/upstairs.rbz",
    "tagline": "Parametric stairs that update when you change them. No plan needed.",
    "use": "Draw a stair by two points, along a path, or down from the edge of an upper floor, and it follows the mouse as you go. Straight, L, U, winders, spiral, curved, split, ladder and along a path, built in wood, concrete, steel, steel pan or grate. Change anything in the panel (Type, Size, Build, Treads, Landings, Rails) and the stair updates, with a 3D preview.",
    "notes": "Railings use Fencey-Rail when it is installed (sides against a wall get a wall handrail). US code check (IRC/IBC) with Fix and a Show Code mode: headroom, clear areas and Cut Floor Opening. Presets (residential, deck, basement, commercial, fire stairs, ship ladder) never lose your own stair, and you can save your own designs. Untested in SketchUp.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
    "icon": "catalog/upstairs/two.svg",
    "tools": [
     {
@@ -1513,14 +1518,14 @@
    "id": "uvw-mapper",
    "name": "UVW Mapper",
    "extension": "UVW Mapper",
-   "version": "2.2.3",
+   "version": "2.2.4",
    "cat": "materials",
    "file": "uvw_mapper.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/uvw_mapper.rbz",
    "tagline": "Planar, box, cylinder and sphere texture mapping, plus random, blend, align to edge and mapping each part.",
    "use": "Gets textures to sit right on walls, boards, columns, domes and signs. Select faces, groups or components and click a mapping; the panel opens and changes show live. Random breaks up copy-pasted planks and stones. Blend mixes soft patches into a bigger copy of the texture so repeats disappear with no seams. Fit Each Part maps every tube, bar and post of a railing on its own, and Auto Shape wraps round pieces, boxes square bars and follows bent pipes.",
    "notes": "Random and Blend stack on top of any mapping.",
-   "whatsnew": "New Fit Each Part maps every piece of a railing (tubes, bars, posts) on its own, and Auto Shape wraps round pieces, boxes square bars and follows bent pipes with no seam. Box starts on Part. Checker now also works on faces with only a plain color.",
+   "whatsnew": "New Fit Each Part maps every piece of a railing (tubes, bars, posts) on its own, and Auto Shape wraps round pieces, boxes square bars and follows bent pipes with no seam. Box starts on Part. Checker now also works on faces with only a plain color. Also: TroyBuilt now shows as the author in SketchUp's Extension Manager.",
    "icon": "catalog/uvw-mapper/box.svg",
    "tools": [
     {
@@ -1603,7 +1608,7 @@
    "file": "workspaces.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/workspaces.rbz",
    "tagline": "Photoshop-style named workspaces for SketchUp.",
-   "use": "Make named workspaces that choose which extensions load, which toolbars show and, if you like, where toolbars and trays sit. Switch instantly; anything SketchUp can only change at startup finishes at your next normal restart. Formerly LoadOut. The same workspaces are built into SU Manager.",
+   "use": "Make named workspaces that choose which extensions load, which toolbars show and, if you like, where toolbars and trays sit. Switch instantly; anything SketchUp can only change at startup finishes at your next normal restart. Formerly LoadOut. The same workspaces are built into TroyBuilt Manager.",
    "notes": "Each workspace is also listed under Extensions > TroyBuilt > Workspaces, so it can get a keyboard shortcut.",
    "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
    "icon": "catalog/workspaces/workspaces.svg",
