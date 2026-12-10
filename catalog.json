@@ -1220,14 +1220,14 @@
    "id": "tabby",
    "name": "Tabby",
    "extension": "Tabby",
-   "version": "1.3.8",
+   "version": "1.3.9",
    "cat": "workflow",
    "file": "tabby.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/tabby.rbz",
    "tagline": "A tabbed bar for your favorite plugins' tools.",
    "use": "Each tab has a text name and shows one plugin's tools (any installed extension, plus SketchUp's own tools); several plugins can share a tab. Click a tab, then a tool. The gear button opens an Edit panel to rename, reorder and remove tabs, add or remove single tools (even from other plugins), and set size, names, layout (tabs on top or a side bar) and fold, with OK/Cancel.",
    "notes": "Opens with SketchUp where you left it (Edit panel option). Right-click tools or tabs for quick changes. Blue title bar on Windows 11. Needs SketchUp 2022 or newer. Untested in SketchUp.",
-   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
+   "whatsnew": "Lighter on SketchUp: Tabby now only checks the tools you can see, and only when something changes, so it no longer slows SketchUp down while it is open.",
    "icon": "catalog/tabby/tabby.svg",
    "tools": [
     {
@@ -1411,14 +1411,14 @@
    "id": "su-manager",
    "name": "TroyBuilt Manager",
    "extension": "SU Manager",
-   "version": "2.13.2",
+   "version": "2.14.3",
    "cat": "workflow",
    "file": "troybuilt_manager.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/troybuilt_manager.rbz",
    "tagline": "A friendlier extension manager, with every TroyBuilt plugin one click away.",
-   "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. NightOut dark mode is built in. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
-   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back.",
-   "whatsnew": "Fix: loading a workspace with \"Remember toolbar spots\" now brings back only toolbar and panel positions, so other plugins' settings (like Tabby's tools) are no longer reset to old copies. The workspace edit page no longer grows the window off screen.",
+   "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. Startup Times shows which plugins slow down SketchUp's start, with a button to time the next start and restart. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
+   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back. NightOut (dark mode) is its own plugin again since 2.14.",
+   "whatsnew": "New Startup Times page and toolbar button (from StartMeUp): see which plugins slow down SketchUp's start, open any of them to turn it off, and restart from there. NightOut is a separate plugin again (install it for dark mode; settings carry over). The Windows file picker now opens at about half the screen. Loading a workspace no longer resets other plugins' settings.",
    "icon": "catalog/su-manager/plugged_up.svg",
    "tools": [
     {
@@ -1450,6 +1450,11 @@
      "name": "Load a Setup",
      "desc": "Shows what is different on this computer, then sets SketchUp up the same way.",
      "icon": "catalog/su-manager/load.svg"
+    },
+    {
+     "name": "Startup Times",
+     "desc": "Shows how long each plugin took to load at the last start, slowest first. Click a plugin to open it, so you can turn it off.",
+     "icon": "catalog/su-manager/startup_times.svg"
     }
    ],
    "previews": [
