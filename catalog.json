@@ -167,6 +167,33 @@
    ]
   },
   {
+   "id": "bridge",
+   "name": "Claude Bridge",
+   "extension": "Claude Bridge",
+   "version": "1.1.1",
+   "cat": "workflow",
+   "file": "claude_bridge.rbz",
+   "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/claude_bridge.rbz",
+   "tagline": "Lets Claude Code on your computer look at and work in your open SketchUp model.",
+   "use": "Click the Claude Bridge button to turn it on, then ask Claude Code (or a Remote Control session) started in your ClaudeBridge folder to work in SketchUp. The plugin writes a CLAUDE.md there that tells Claude how to connect. Claude can run commands, read model info, take screenshots of the view and read the Ruby Console. Click the button again to turn it off.",
+   "notes": "Off until you turn it on. Only programs on your own computer can reach it, and they need a secret token. Every change Claude makes is one undo step. Needs the Claude desktop app or Claude Code (both install without admin rights). Untested in SketchUp.",
+   "whatsnew": "New in the catalog. Lets Claude Code work in your open SketchUp model: uses fewer tokens (short replies, small screenshots, built-in helpers). TroyBuilt now shows as the author.",
+   "icon": "catalog/bridge/bridge.svg",
+   "tools": [
+    {
+     "name": "Claude Bridge",
+     "desc": "On/off switch. Stays pressed while Claude can reach SketchUp. The menu also has Turn On When SketchUp Starts, Connection Info, Open Bridge Folder and New Secret Token.",
+     "icon": "catalog/bridge/bridge.svg"
+    }
+   ],
+   "previews": [
+    {
+     "cap": "Toolbar",
+     "src": "catalog/bridge/shot1.jpg"
+    }
+   ]
+  },
+  {
    "id": "escapee",
    "name": "Escapee",
    "extension": "Escapee",
