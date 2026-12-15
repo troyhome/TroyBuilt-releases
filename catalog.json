@@ -1411,14 +1411,14 @@
    "id": "su-manager",
    "name": "TroyBuilt Manager",
    "extension": "SU Manager",
-   "version": "2.14.3",
+   "version": "2.14.6",
    "cat": "workflow",
    "file": "troybuilt_manager.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/troybuilt_manager.rbz",
    "tagline": "A friendlier extension manager, with every TroyBuilt plugin one click away.",
    "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. Startup Times shows which plugins slow down SketchUp's start, with a button to time the next start and restart. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
-   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back. NightOut (dark mode) is its own plugin again since 2.14.",
-   "whatsnew": "New Startup Times page and toolbar button (from StartMeUp): see which plugins slow down SketchUp's start, open any of them to turn it off, and restart from there. NightOut is a separate plugin again (install it for dark mode; settings carry over). The Windows file picker now opens at about half the screen. Loading a workspace no longer resets other plugins' settings.",
+   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back. NightOut (dark mode) is its own plugin again since 2.14. Load a Setup keeps this computer's file locations.",
+   "whatsnew": "Load a Setup no longer copies file and folder paths (Preferences > Files locations like Templates and Classifications) from the other computer, so they stay pointed at this one. Lists keep their scroll spot when you click or the panel redraws, instead of jumping back to the top.",
    "icon": "catalog/su-manager/plugged_up.svg",
    "tools": [
     {
@@ -1523,14 +1523,14 @@
    "id": "uvw-mapper",
    "name": "UVW Mapper",
    "extension": "UVW Mapper",
-   "version": "2.2.4",
+   "version": "2.3.1",
    "cat": "materials",
    "file": "uvw_mapper.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/uvw_mapper.rbz",
-   "tagline": "Planar, box, cylinder and sphere texture mapping, plus random, blend, align to edge and mapping each part.",
-   "use": "Gets textures to sit right on walls, boards, columns, domes and signs. Select faces, groups or components and click a mapping; the panel opens and changes show live. Random breaks up copy-pasted planks and stones. Blend mixes soft patches into a bigger copy of the texture so repeats disappear with no seams. Fit Each Part maps every tube, bar and post of a railing on its own, and Auto Shape wraps round pieces, boxes square bars and follows bent pipes.",
+   "tagline": "Planar, box, cylinder and sphere texture mapping, plus random, blend, align to edge, move on the model and mapping each part.",
+   "use": "Gets textures to sit right on walls, boards, columns, domes and signs. Select faces, groups or components and click a mapping; the panel opens and changes show live. Random breaks up copy-pasted planks and stones. Blend mixes soft patches into a bigger copy of the texture so repeats disappear with no seams. Fit Each Part maps every tube, bar and post of a railing on its own, and Auto Shape wraps round pieces, boxes square bars and follows bent pipes. Move on Model lets you slide, turn and size the texture right on the model, or pin it and bend it into perspective, for everything selected at once. Remove Textures takes every texture off the selection in one step.",
    "notes": "Random and Blend stack on top of any mapping.",
-   "whatsnew": "New Fit Each Part maps every piece of a railing (tubes, bars, posts) on its own, and Auto Shape wraps round pieces, boxes square bars and follows bent pipes with no seam. Box starts on Part. Checker now also works on faces with only a plain color. Also: TroyBuilt now shows as the author in SketchUp's Extension Manager.",
+   "whatsnew": "New Move on Model tool: grab the texture right on the model, like SketchUp's own texture tool but for everything selected at once. Drag handles to slide, turn, size or stretch it, or drop up to 4 pins and drag one (4 pins bend it into perspective), with snapping and typed values. New Remove Textures button takes every texture off the selection, inside groups and components too, in one undo step.",
    "icon": "catalog/uvw-mapper/box.svg",
    "tools": [
     {
@@ -1579,9 +1579,19 @@
      "icon": "catalog/uvw-mapper/checker.svg"
     },
     {
+     "name": "Move on Model",
+     "desc": "Grab the texture on the model: slide, turn, size or stretch it with handles, or drop up to 4 pins and drag (4 pins bend it into perspective).",
+     "icon": "catalog/uvw-mapper/move.svg"
+    },
+    {
      "name": "Reset",
      "desc": "Puts the original texture back with SketchUp's normal mapping.",
      "icon": "catalog/uvw-mapper/reset.svg"
+    },
+    {
+     "name": "Remove Textures",
+     "desc": "Takes every texture off what is selected, inside groups and components too, in one undo step. Plain colors stay.",
+     "icon": "catalog/uvw-mapper/remove.svg"
     },
     {
      "name": "Panel",
