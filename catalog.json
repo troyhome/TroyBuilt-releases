@@ -351,14 +351,14 @@
    "id": "ginzu",
    "name": "Ginzu",
    "extension": "Ginzu",
-   "version": "1.0.8",
+   "version": "1.0.10",
    "cat": "modeling",
    "file": "ginzu.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/ginzu.rbz",
    "tagline": "Draw an outline, then slice, crop or split off everything it crosses.",
    "use": "Select groups, components or loose geometry (or nothing, for everything in view), click the corners of an outline or drag a rectangle, and Ginzu cuts through all of it at once. The only difference between the tools is what happens to the other side: Slice keeps it joined, Crop deletes it, Detach makes it its own group. The outline follows the face under the cursor; Shift locks the plane, Ctrl (Option on Mac) puts it on the ground, Tab flips which side.",
    "notes": "One Undo per outline; big jobs show a progress bar with Cancel. Groups inside groups are cut too (or kept whole), and component copies are made unique first unless you pick All copies. Untested in SketchUp.",
-   "whatsnew": "Simpler one-page help with the real toolbar icons beside every tool. One-click plane cuts moved to their own plugin, Samurai-4-u. Also: TroyBuilt now shows as the author in SketchUp's Extension Manager.",
+   "whatsnew": "Fixes a false virus alarm: Windows Defender could flag Ginzu as a trojan when installing. Ginzu no longer writes log files to the temp folder (it logs to the Ruby Console only). Nothing else changed.",
    "icon": "catalog/ginzu/slice.svg",
    "tools": [
     {
@@ -868,14 +868,14 @@
    "id": "site-drape",
    "name": "Site Drape",
    "extension": "Site Drape",
-   "version": "3.0.4",
+   "version": "3.1.0",
    "cat": "site",
    "file": "site_drape.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/site_drape.rbz",
-   "tagline": "Drape plans onto terrain and make terrain from contours.",
-   "use": "Lay a site plan, lots or building outlines onto a terrain or any other surface. The draped copy follows every edit of the original or the surface, or you can update by hand. Paint shapes, raise them into blocks, or bake them into plain geometry. It also turns imported CAD contours into a clean terrain and gives a terrain a solid base like a site model.",
-   "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This and Terrain Base for terrains. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
-   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
+   "tagline": "Drape plans onto terrain, make terrain from contours and grade building pads.",
+   "use": "Lay a site plan, lots or building outlines onto a terrain or any other surface. The draped copy follows every edit of the original or the surface, or you can update by hand. Paint shapes, raise them into blocks, or bake them into plain geometry. It also turns imported CAD contours into a clean terrain and gives a terrain a solid base like a site model. Grade Pad cuts and fills a flat building pad into a terrain, with banks that slope back to the ground and regrade when the outline moves.",
+   "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This, Grade Pad on This and Terrain Base for terrains. Right-click a pad outline or graded terrain for Edit Grade Pad, Show/Hide Outline, Bake and Remove Grade Pad. The original terrain is never changed: it is hidden and a graded copy sits beside it. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
+   "whatsnew": "New Grade Pad tool: draw an outline on a terrain and it cuts and fills a flat building pad, with banks sloping back to the ground (type slopes as 3:1 or 33%). Set the pad height from the ground, a clicked point or a number, round or mitered corners, and a drainage fall. Your terrain is never changed: a graded copy replaces it on screen and regrades when you move the pad. Retaining walls are not in yet.",
    "icon": "catalog/site-drape/plan.svg",
    "tools": [
     {
@@ -892,6 +892,11 @@
      "name": "Flatten",
      "desc": "The same Flatten as Mega Push Pull, for messy CAD plans before draping.",
      "icon": "catalog/site-drape/flatten.svg"
+    },
+    {
+     "name": "Grade Pad",
+     "desc": "Draw an outline (or pick a flat shape) on a terrain: cuts and fills a flat pad with cut and fill banks (3:1 or 33%), pad height from the ground or a clicked point, round or mitered corners, drainage fall. Shows cut and fill amounts; warns if a bank runs off the terrain.",
+     "icon": "catalog/site-drape/grade_pad.svg"
     },
     {
      "name": "Drape",
@@ -925,8 +930,12 @@
      "src": "catalog/site-drape/shot1.jpg"
     },
     {
-     "cap": "Settings panel",
+     "cap": "Grade Pad panel",
      "src": "catalog/site-drape/shot2.jpg"
+    },
+    {
+     "cap": "Settings panel",
+     "src": "catalog/site-drape/shot3.jpg"
     }
    ]
   },
@@ -1438,14 +1447,14 @@
    "id": "su-manager",
    "name": "TroyBuilt Manager",
    "extension": "SU Manager",
-   "version": "2.14.6",
+   "version": "2.14.9",
    "cat": "workflow",
    "file": "troybuilt_manager.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/troybuilt_manager.rbz",
    "tagline": "A friendlier extension manager, with every TroyBuilt plugin one click away.",
    "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. Startup Times shows which plugins slow down SketchUp's start, with a button to time the next start and restart. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
    "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back. NightOut (dark mode) is its own plugin again since 2.14. Load a Setup keeps this computer's file locations.",
-   "whatsnew": "Load a Setup no longer copies file and folder paths (Preferences > Files locations like Templates and Classifications) from the other computer, so they stay pointed at this one. Lists keep their scroll spot when you click or the panel redraws, instead of jumping back to the top.",
+   "whatsnew": "Save My Setup has a new For a Mac tick: it leaves out Windows-only extensions and the toolbar layout but keeps your shortcuts, and Load a Setup on the Mac moves them into the Mac's own shortcut list. Load a Setup never copies SketchUp's own extensions (like the Windows-only Revit Importer).",
    "icon": "catalog/su-manager/plugged_up.svg",
    "tools": [
     {
@@ -1470,7 +1479,7 @@
     },
     {
      "name": "Save My Setup",
-     "desc": "Saves extensions, toolbars, layout and shortcuts to one .susync file.",
+     "desc": "Saves extensions, toolbars, layout and shortcuts to one .susync file. For a Mac leaves out Windows-only extensions.",
      "icon": "catalog/su-manager/save.svg"
     },
     {
