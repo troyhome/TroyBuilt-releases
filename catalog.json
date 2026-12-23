@@ -401,14 +401,14 @@
    "id": "ivy-league",
    "name": "Ivy League",
    "extension": "Ivy League",
-   "version": "1.7.8",
+   "version": "1.7.9",
    "cat": "building",
    "file": "ivy_league.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/ivy_league.rbz",
    "tagline": "Grows climbing ivy over your model.",
    "use": "Paint a spot, draw a path, hang it off a ledge, or cover selected faces, and ivy grows over the surfaces: climbing, turning at corners and going over edges. Each tool has its own growth settings, or link any of them. Leaves are bent photo-real leaf shapes, and you can add your own leaf pictures in the Leaf Library. Opacity masks export for Enscape, Twinmotion and V-Ray.",
    "notes": "While growing: Tab gives a new look, Up and Down make it longer or shorter.",
-   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
+   "whatsnew": "Cover Selection now grows ivy on walls with no level bottom edge, like triangles and slanted walls.",
    "icon": "catalog/ivy-league/grow.svg",
    "tools": [
     {
@@ -868,14 +868,14 @@
    "id": "site-drape",
    "name": "Site Drape",
    "extension": "Site Drape",
-   "version": "3.1.0",
+   "version": "3.2.0",
    "cat": "site",
    "file": "site_drape.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/site_drape.rbz",
    "tagline": "Drape plans onto terrain, make terrain from contours and grade building pads.",
    "use": "Lay a site plan, lots or building outlines onto a terrain or any other surface. The draped copy follows every edit of the original or the surface, or you can update by hand. Paint shapes, raise them into blocks, or bake them into plain geometry. It also turns imported CAD contours into a clean terrain and gives a terrain a solid base like a site model. Grade Pad cuts and fills a flat building pad into a terrain, with banks that slope back to the ground and regrade when the outline moves.",
-   "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This, Grade Pad on This and Terrain Base for terrains. Right-click a pad outline or graded terrain for Edit Grade Pad, Show/Hide Outline, Bake and Remove Grade Pad. The original terrain is never changed: it is hidden and a graded copy sits beside it. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
-   "whatsnew": "New Grade Pad tool: draw an outline on a terrain and it cuts and fills a flat building pad, with banks sloping back to the ground (type slopes as 3:1 or 33%). Set the pad height from the ground, a clicked point or a number, round or mitered corners, and a drainage fall. Your terrain is never changed: a graded copy replaces it on screen and regrades when you move the pad. Retaining walls are not in yet.",
+   "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This, Grade Pad on This and Terrain Base for terrains. Select a pad and click Grade Pad to move it up or down again. Right-click a pad outline or graded terrain for Edit Grade Pad, Show/Hide Outline, Bake and Remove Grade Pad. The original terrain is never changed: it is hidden and a graded copy sits beside it. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
+   "whatsnew": "Grade Pad is much easier: after you draw the outline, the pad rides on your mouse like Push/Pull (move up to build, down to dig) and the ground regrades live. Hover a point to take its height, or type a height. Banks now always fit the terrain (made just steep enough, shown in amber). The panel is smaller, with the rest under Options.",
    "icon": "catalog/site-drape/plan.svg",
    "tools": [
     {
@@ -895,7 +895,7 @@
     },
     {
      "name": "Grade Pad",
-     "desc": "Draw an outline (or pick a flat shape) on a terrain: cuts and fills a flat pad with cut and fill banks (3:1 or 33%), pad height from the ground or a clicked point, round or mitered corners, drainage fall. Shows cut and fill amounts; warns if a bank runs off the terrain.",
+     "desc": "Draw an outline (or pick a flat shape) on a terrain, then move the mouse up or down like Push/Pull: the pad cuts and fills with banks that always fit, and the ground regrades live. Hover a point to take its height, type a height, or nudge with the arrow keys. Options: cut and fill slopes (3:1 or 33%), round or mitered corners, drainage fall.",
      "icon": "catalog/site-drape/grade_pad.svg"
     },
     {
@@ -1017,14 +1017,14 @@
    "id": "soapy-revit",
    "name": "Soapy Revit",
    "extension": "Soapy Revit",
-   "version": "1.18.2",
+   "version": "1.24.8",
    "cat": "workflow",
    "file": "soapy_revit.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/soapy_revit.rbz",
    "tagline": "Bring a Revit model into SketchUp and tidy it up in one click.",
    "use": "Imports a Revit (.rvt) file with SketchUp's own importer, a .soapy file from the Soapy Revit Export add-in for Revit (no Revit importer needed), or an IFC. Then one Tidy Up button cleans it: throws away tags you don't want (Rooms, Levels, Stairs...), centers it on 0,0,0, removes stray far-off pieces, and rebuilds the rest as one clean group per tag, with doors, windows and furniture as their own groups or shared components and glass grouped inside.",
    "notes": "A small dialog asks about stray pieces, centering and levels before anything comes in. Reimport a newer .soapy export in place, even after Tidy Up: only what changed or everything; keep, pick or replace pieces you edited, and keep your materials. Exterior and interior walls go on their own tags, sorted by the building's shape. Rename tags and reimports follow. Every long job shows progress with a Cancel that undoes everything.",
-   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
+   "whatsnew": "Much faster Tidy Up and .soapy import on big, detailed models, and Tidy Up keeps each wall kind in one clean group. Clean Up Walls no longer removes room walls and now has progress and Cancel. The import keeps its progress window and Cancel until the model is on screen. Curved pieces come in smooth, small strays under the building are removed, and Cancel answers right away.",
    "icon": "catalog/soapy-revit/import.svg",
    "tools": [
     {
@@ -1256,14 +1256,14 @@
    "id": "tabby",
    "name": "Tabby",
    "extension": "Tabby",
-   "version": "1.3.9",
+   "version": "1.4.0",
    "cat": "workflow",
    "file": "tabby.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/tabby.rbz",
    "tagline": "A tabbed bar for your favorite plugins' tools.",
-   "use": "Each tab has a text name and shows one plugin's tools (any installed extension, plus SketchUp's own tools); several plugins can share a tab. Click a tab, then a tool. The gear button opens an Edit panel to rename, reorder and remove tabs, add or remove single tools (even from other plugins), and set size, names, layout (tabs on top or a side bar) and fold, with OK/Cancel.",
+   "use": "Each tab has a text name and shows one plugin's tools (any installed extension, plus SketchUp's own tools); several plugins can share a tab. Click a tab, then a tool. The gear button opens an Edit panel to rename, reorder and remove tabs, add or remove single tools (even from other plugins), and set size, names, layout (tabs on top or a side bar) and fold, with OK/Cancel. Save whole setups as layouts and switch between them, or export and import them.",
    "notes": "Opens with SketchUp where you left it (Edit panel option). Right-click tools or tabs for quick changes. Blue title bar on Windows 11. Needs SketchUp 2022 or newer. Untested in SketchUp.",
-   "whatsnew": "Lighter on SketchUp: Tabby now only checks the tools you can see, and only when something changes, so it no longer slows SketchUp down while it is open.",
+   "whatsnew": "Saved layouts: the Edit panel has a Layouts row to save, load, delete, export and import whole Tabby setups. TroyBuilt Manager's Save My Setup can carry them to another computer.",
    "icon": "catalog/tabby/tabby.svg",
    "tools": [
     {
@@ -1447,14 +1447,14 @@
    "id": "su-manager",
    "name": "TroyBuilt Manager",
    "extension": "SU Manager",
-   "version": "2.14.9",
+   "version": "2.15.4",
    "cat": "workflow",
    "file": "troybuilt_manager.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/troybuilt_manager.rbz",
    "tagline": "A friendlier extension manager, with every TroyBuilt plugin one click away.",
    "use": "Search, sort and group your extensions, turn them on or off, reload, update from an .rbz, check for updates (from TroyBuilt's public GitHub releases) and uninstall them cleanly. The TroyBuilt page lists every TroyBuilt plugin, installed or not, with pictures, how to use it and its tools, and an Install or Update button right there. Workspaces let you save named setups (which extensions load, which toolbars show) and switch between them. Save My Setup and Load a Setup copy your SketchUp setup to another computer. Startup Times shows which plugins slow down SketchUp's start, with a button to time the next start and restart. Formerly SU Manager and Plugged Up; replaces Workspaces and SU Sync.",
-   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back. NightOut (dark mode) is its own plugin again since 2.14. Load a Setup keeps this computer's file locations.",
-   "whatsnew": "Save My Setup has a new For a Mac tick: it leaves out Windows-only extensions and the toolbar layout but keeps your shortcuts, and Load a Setup on the Mac moves them into the Mac's own shortcut list. Load a Setup never copies SketchUp's own extensions (like the Windows-only Revit Importer).",
+   "notes": "Extensions > TroyBuilt > TroyBuilt Manager > Undo Last Load puts a loaded setup back. NightOut (dark mode) is its own plugin again since 2.14. Load a Setup keeps this computer's file locations. Select Soapy Revit to install its Revit add-in for Revit 2025-2027 (Windows, no admin rights).",
+   "whatsnew": "Save My Setup and Load a Setup can now carry your Tabby layout. Floating toolbars no longer turn big and pixelated while SketchUp is busy (Windows). Select Soapy Revit to install, update or remove its Revit add-in (Soapy Export 1.7.0) for Revit 2025, 2026 or 2027.",
    "icon": "catalog/su-manager/plugged_up.svg",
    "tools": [
     {
