@@ -868,14 +868,14 @@
    "id": "site-drape",
    "name": "Site Drape",
    "extension": "Site Drape",
-   "version": "3.2.0",
+   "version": "3.4.0",
    "cat": "site",
    "file": "site_drape.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/site_drape.rbz",
    "tagline": "Drape plans onto terrain, make terrain from contours and grade building pads.",
-   "use": "Lay a site plan, lots or building outlines onto a terrain or any other surface. The draped copy follows every edit of the original or the surface, or you can update by hand. Paint shapes, raise them into blocks, or bake them into plain geometry. It also turns imported CAD contours into a clean terrain and gives a terrain a solid base like a site model. Grade Pad cuts and fills a flat building pad into a terrain, with banks that slope back to the ground and regrade when the outline moves.",
-   "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This, Grade Pad on This and Terrain Base for terrains. Select a pad and click Grade Pad to move it up or down again. Right-click a pad outline or graded terrain for Edit Grade Pad, Show/Hide Outline, Bake and Remove Grade Pad. The original terrain is never changed: it is hidden and a graded copy sits beside it. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
-   "whatsnew": "Grade Pad is much easier: after you draw the outline, the pad rides on your mouse like Push/Pull (move up to build, down to dig) and the ground regrades live. Hover a point to take its height, or type a height. Banks now always fit the terrain (made just steep enough, shown in amber). The panel is smaller, with the rest under Options.",
+   "use": "Lay a site plan, lots or building outlines onto a terrain or any other surface. The draped copy follows every edit of the original or the surface, or you can update by hand. Paint shapes, raise them into blocks, or bake them into plain geometry. It also turns imported CAD contours into a clean terrain and gives a terrain a solid base like a site model. Grade Pad cuts and fills a flat pad under a building or a shape you draw, with banks that slope back to the ground. It stays parametric: move the building, change the footprint or edit the topo and the pad regrades.",
+   "notes": "Right-click a drape or a terrain and open the Site Drape submenu: Live Updates, Paint Shapes, Block Height, Bake and Undrape for drapes, Drape onto This, Grade Pad on This and Terrain Base for terrains. Select a pad or its building and click Grade Pad to edit it. Pads follow their building and regrade when it moves. Right-click a pad outline or graded terrain for Edit Grade Pad, Show/Hide Outline, Bake and Remove Grade Pad. The original terrain is never changed: it is hidden and a graded copy sits beside it. Roads now live in Roadie; roads made with 2.7 or 2.8 stay in your models as they are.",
+   "whatsnew": "Grade Pad now works from a building: pick the building, click the terrain, and a pad is graded under its footprint. A small step-by-step window (like Settings) walks you through it: offset, outline (Exact, Smoothed or Box), pad Flat or a slab up or down, and separate colors for fill and cut banks, then Build with progress and Cancel. The pad stays linked to the building and regrades when the building moves or the topo changes.",
    "icon": "catalog/site-drape/plan.svg",
    "tools": [
     {
@@ -895,7 +895,7 @@
     },
     {
      "name": "Grade Pad",
-     "desc": "Draw an outline (or pick a flat shape) on a terrain, then move the mouse up or down like Push/Pull: the pad cuts and fills with banks that always fit, and the ground regrades live. Hover a point to take its height, type a height, or nudge with the arrow keys. Options: cut and fill slopes (3:1 or 33%), round or mitered corners, drainage fall.",
+     "desc": "Opens a small step-by-step window: 1 pick a building or a pad shape, 2 click the terrain, 3 set offset, outline (Exact, Smoothed or Box), slab and fill/cut colors, then Build (progress with Cancel). Pick a pad or its building and click again to edit it.",
      "icon": "catalog/site-drape/grade_pad.svg"
     },
     {
