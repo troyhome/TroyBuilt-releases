@@ -456,14 +456,14 @@
    "id": "lights-on",
    "name": "Lights On",
    "extension": "Lights On",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "cat": "workflow",
    "file": "lights_on.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/lights_on.rbz",
    "tagline": "One button: all these plugins' panels light or night, on Mac and Windows.",
    "use": "Click the light bulb to switch every panel of these plugins between light and night (dark). Panels already open switch right away and new ones open the same way; the choice is remembered. Works on Mac and Windows. Other companies' panels are left alone.",
    "notes": "If NightOut or TroyBuilt Manager is installed, Lights On just flips NightOut's dark panels switch, so the two never fight.",
-   "whatsnew": "TroyBuilt now shows as the author in SketchUp's Extension Manager. Nothing else changed.",
+   "whatsnew": "Fixes a SketchUp crash on Macs: quitting SketchUp within a few seconds of opening a plugin window could crash it.",
    "icon": "catalog/lights-on/lights_on.svg",
    "tools": [
     {
@@ -567,14 +567,14 @@
    "id": "night-out",
    "name": "NightOut",
    "extension": "NightOut",
-   "version": "2.0.6",
+   "version": "2.0.7",
    "cat": "workflow",
    "file": "night_out.rbz",
    "url": "https://raw.githubusercontent.com/troyhome/TroyPlugs-releases/main/rbz/night_out.rbz",
    "tagline": "Dark SketchUp interface in a color you pick, plus dark plugin panels.",
    "use": "Turns SketchUp's interface dark in a color you pick (Windows, SketchUp 2024 and newer), with a light or dark modeling window. Panels of all these plugins go dark with it, with no change to the plugins. Your materials are never changed. NightOut is also built into TroyBuilt Manager; install this one only if you want it on its own.",
    "notes": "Switching styles or scenes keeps the new style's colors as your own and darkens it again.",
-   "whatsnew": "New name for the menu: everything is now under Extensions > TroyBuilt (was TroyPlugs). Nothing else changed.",
+   "whatsnew": "Fixes a SketchUp crash on Macs: quitting SketchUp within a few seconds of opening a plugin window could crash it.",
    "icon": "catalog/night-out/night_out.svg",
    "tools": [
     {
